@@ -21,3 +21,6 @@ Estructurar una cuenta de usuario base y sus variantes especializadas, reutiliza
 ## 📚 Conceptos aplicados
 
 Herencia · Sobrescritura de métodos · Polimorfismo · Uso de `super` · Encapsulamiento · Colecciones (`Set`, `List`) · Validación de datos
+
+
+![U3 ejercicio32](U3%20ejercicio32.png)
